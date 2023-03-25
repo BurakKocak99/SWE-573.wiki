@@ -18,7 +18,7 @@ I went to Antalya at the start of my first work for a Technology & Innovation Co
 - Users shall be able to edit their stories such as title, place, time. 
 - Users shall be able to search using titles, profiles or stories.
 
-# Non-Functional Requirements
+## Non-Functional Requirements
 - The personal information of the users should be kept secret. 
 - The software shall have the ability to handle more than 1000 stories being post at the same time. 
 - The system shall be scalable for future integrations and development. 
