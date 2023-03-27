@@ -12,7 +12,9 @@ I went to Antalya at the start of my first work for a Technology & Innovation Co
 - The software should run on a web page. 
 - Users shall access the webpage using Email and Password they created. 
 - Users shall be ableto post their stories. 
-- Users shall be able to see, comment and like others stories. 
+- Users shall be able to view stories.
+- Users shall be able to comment on stories.
+- Users shall be able to like stories. 
 - Users shall be able to follow other users. 
 - Users shall be able to edit their personal information. 
 - Users shall be able to edit their stories such as title, place, time. 
