@@ -10,56 +10,56 @@ I went to Antalya at the start of my first work for a Technology & Innovation Co
 4. The application shall be locally deployed using docker configurations provided.
 5. The application shall have an admin panel.
 6. The Django Data Base objects should be visible from admin panel. 
-- The admin panel in the application should provide Data Base control (**add**, **delete**, **edit**).
+7. The admin panel in the application should provide Data Base control (**add**, **delete**, **edit**).
 
 ### Profile Management Requirements
-- Users shall be able to sign up to the application using their "**First Name**", "**Last Name**", "**username**", "**email**" and "**password**".
-- Users shall login the webpage using Username and Password they created. 
-- Users shall be able to add Biography to their profile
-- Users shall be able to Edit their First Name, Last Name, email and Biography.
-- Users shall be able to logout from a profile and login via another profile as they wish.
-- Users shall be logged in for a period of time unless they log out from the app or they stay inactive for too long.
-- Users shall be able to view their own profiles.
-- Users shall be able to view others profiles.
+8. Users shall be able to sign up to the application using their "**First Name**", "**Last Name**", "**username**", "**email**" and "**password**".
+9. Users shall login the webpage using Username and Password they created. 
+10. Users shall be able to add Biography to their profile
+11. Users shall be able to Edit their First Name, Last Name, email and Biography.
+12. Users shall be able to logout from a profile and login via another profile as they wish.
+13. Users shall be logged in for a period of time unless they log out from the app or they stay inactive for too long.
+14. Users shall be able to view their own profiles.
+15. Users shall be able to view others profiles.
 
 ### Post and Review Requirements
-- Users shall be able to enter "**Title**", "**Story**", "**Time**" and "**Place**" information for a story.
-- Users shall be able to post stories. 
-- Users shall be able to view stories.
-- Users shall be able to see all of the stories posted in their home page.
-- Stories should be listed in the home page and profile page.
-- Each user shall be able to post as many stories as they wish.
-- When a user is deleted all of the related stories shall be deleted too.
-- Users shall be able to use google map on the story review page to see the place from the perspectives "**Google Maps View**", "**Satellite View**" and "**Street View**"
+16. Users shall be able to enter "**Title**", "**Story**", "**Time**" and "**Place**" information for a story.
+17. Users shall be able to post stories. 
+18. Users shall be able to view stories.
+19. Users shall be able to see all of the stories posted in their home page.
+20. Stories should be listed in the home page and profile page.
+21. Each user shall be able to post as many stories as they wish.
+22. When a user is deleted all of the related stories shall be deleted too.
+23. Users shall be able to use google map on the story review page to see the place from the perspectives "**Google Maps View**", "**Satellite View**" and "**Street View**"
 
 ### Story Interaction Requirements
-- Users shall be able to comment on stories.
-- Users shall be able to like others stories.
-- Users should not be able to like their own stories. 
-- Users shall be able to view comments for a specific story along with the author of the comment.
-- Users shall be able to see the number of likes and comments from home page and profile page where stories are listed.
+24. Users shall be able to comment on stories.
+25. Users shall be able to like others stories.
+26. Users should not be able to like their own stories. 
+27. Users shall be able to view comments for a specific story along with the author of the comment.
+28. Users shall be able to see the number of likes and comments from home page and profile page where stories are listed.
 
 ### Follow Managment Requirements
-- Users shall be able to follow other users.
-- Users shall be able to unfollow other users.
-- Users shall be able to see the list of users following a specific profile.
-- Users shall be able to see the list of users followed by a specific profile.
-- Users shall be able to follow/unfollow others from their profile page.
-- Users shall be able to follow/unfollow others from the follower/following pages from a specific profile.
-- Users shall be able to see the number of followers/following of a user from their profile page.
+29. Users shall be able to follow other users.
+30. Users shall be able to unfollow other users.
+31. Users shall be able to see the list of users following a specific profile.
+32. Users shall be able to see the list of users followed by a specific profile.
+33. Users shall be able to follow/unfollow others from their profile page.
+34. Users shall be able to follow/unfollow others from the follower/following pages from a specific profile.
+35. Users shall be able to see the number of followers/following of a user from their profile page.
 
 ## Non-Functional Requirements
 ### Security
-- The personal information of the users should be kept secret. 
-- The access to the hosting server shall be kept limited.
+36. The personal information of the users should be kept secret. 
+37. The access to the hosting server shall be kept limited.
 
 ### Accessibility
-- The software shall be accessible for more than 100+ users at the same time.
+38. The software shall be accessible for more than 100+ users at the same time.
 
 ## Adaptability
-- The system shall be scalable for future integrations and development. 
-- The system shall have ease of integritibility for add-ons and plug ins. 
+39. The system shall be scalable for future integrations and development. 
+40. The system shall have ease of integritibility for add-ons and plug ins. 
 
 ## Ease of use
-- The application shall be easy to use for users to navigate between pages.
-- The application shall provide easy to understand labels for users to interact with when using system functionalities.
+41. The application shall be easy to use for users to navigate between pages.
+42. The application shall provide easy to understand labels for users to interact with when using system functionalities.
