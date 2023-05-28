@@ -13,7 +13,7 @@ I went to Antalya at the start of my first work for a Technology & Innovation Co
 - The admin panel in the application should provide Data Base control (**add**, **delete**, **edit**).
 
 ### Profile Management Requirements
-- Users shall be able to sign up to the application using their **First Name**, **Last Name**, **username**, **email **and **password**.
+- Users shall be able to sign up to the application using their **First Name**, **Last Name**, **username**, **email** and **password**.
 - Users shall login the webpage using Username and Password they created. 
 - Users shall be able to add Biography to their profile
 - Users shall be able to Edit their First Name, Last Name, email and Biography.
@@ -30,7 +30,7 @@ I went to Antalya at the start of my first work for a Technology & Innovation Co
 - Stories should be listed in the home page and profile page.
 - Each user shall be able to post as many stories as they wish.
 - When a user is deleted all of the related stories shall be deleted too.
-- Users shall be able to use google map on the story review page to see the place from the perspectives "**google maps view**", "**satellite view**" and "**Street View**"
+- Users shall be able to use google map on the story review page to see the place from the perspectives "**Google Maps View**", "**Satellite View**" and "**Street View**"
 
 ## Story Interaction Requirements
 - Users shall be able to comment on stories.
@@ -39,7 +39,15 @@ I went to Antalya at the start of my first work for a Technology & Innovation Co
 - Users shall be able to view comments for a specific story along with the author of the comment.
 - Users shall be able to see the number of likes and comments from home page and profile page where stories are listed.
 
+## Follow Managment Requirements
 - Users shall be able to follow other users.
+- Users shall be able to unfollow other users.
+- Users shall be able to see the list of users following a specific profile.
+- Users shall be able to see the list of users followed by a specific profile.
+- Users shall be able to follow/unfollow others from their profile page.
+- Users shall be able to follow/unfollow others from the follower/following pages from a specific profile.
+- Users shall be able to see the number of followers/following of a user from their profile page.
+
 ## Non-Functional Requirements
 - The personal information of the users should be kept secret. 
 - The software shall have the ability to handle more than 1000 stories being post at the same time. 
