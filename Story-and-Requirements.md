@@ -56,10 +56,10 @@ I went to Antalya at the start of my first work for a Technology & Innovation Co
 ### Accessibility
 38. The software shall be accessible for more than 100+ users at the same time.
 
-## Adaptability
+### Adaptability
 39. The system shall be scalable for future integrations and development. 
 40. The system shall have ease of integritibility for add-ons and plug ins. 
 
-## Ease of use
+### Ease of use
 41. The application shall be easy to use for users to navigate between pages.
 42. The application shall provide easy to understand labels for users to interact with when using system functionalities.
