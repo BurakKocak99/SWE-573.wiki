@@ -13,7 +13,7 @@ I went to Antalya at the start of my first work for a Technology & Innovation Co
 - The admin panel in the application should provide Data Base control (**add**, **delete**, **edit**).
 
 ### Profile Management Requirements
-- Users shall be able to sign up to the application using their **First Name**, **Last Name**, **username**, **email** and **password**.
+- Users shall be able to sign up to the application using their "**First Name**", "**Last Name**", "**username**", "**email**" and "**password**".
 - Users shall login the webpage using Username and Password they created. 
 - Users shall be able to add Biography to their profile
 - Users shall be able to Edit their First Name, Last Name, email and Biography.
@@ -49,8 +49,17 @@ I went to Antalya at the start of my first work for a Technology & Innovation Co
 - Users shall be able to see the number of followers/following of a user from their profile page.
 
 ## Non-Functional Requirements
+### Security
 - The personal information of the users should be kept secret. 
-- The software shall have the ability to handle more than 1000 stories being post at the same time. 
+- The access to the hosting server shall be kept limited.
+
+### Accessibility
+- The software shall be accessible for more than 100+ users at the same time.
+
+## Adaptability
 - The system shall be scalable for future integrations and development. 
 - The system shall have ease of integritibility for add-ons and plug ins. 
-- The system shall be easy to use for users to navigate between pages.
+
+## Ease of use
+- The application shall be easy to use for users to navigate between pages.
+- The application shall provide easy to understand labels for users to interact with when using system functionalities.
