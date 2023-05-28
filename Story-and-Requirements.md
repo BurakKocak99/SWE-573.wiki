@@ -3,10 +3,10 @@ I went to Antalya at the start of my first work for a Technology & Innovation Co
 
 
 ## Functional Requirements
-### Technical requirements
-- The software shall be accessible via browser. 
-- The software shall be accessible from the public internet.
-- The application should be served as a docker container.
+### 1. Technical requirements
+1.1 The software shall be accessible via browser. 
+1.2 The software shall be accessible from the public internet.
+1.3 The application should be served as a docker container.
 - The application shall be locally deployed using docker configurations provided.
 - The application shall have an admin panel.
 - The Django Data Base objects should be visible from admin panel. 
