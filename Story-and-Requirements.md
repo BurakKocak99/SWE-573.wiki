@@ -3,17 +3,43 @@ I went to Antalya at the start of my first work for a Technology & Innovation Co
 
 
 ## Functional Requirements
-- The software should run on a web page. 
-- Users shall access the webpage using Email and Password they created. 
-- Users shall be ableto post their stories. 
-- Users shall be able to view stories.
-- Users shall be able to comment on stories.
-- Users shall be able to like stories. 
-- Users shall be able to follow other users. 
-- Users shall be able to edit their personal information. 
-- Users shall be able to edit their stories such as title, place, time. 
-- Users shall be able to search using titles, profiles or stories.
+### Technical requirements
+- The software shall be accessible via browser. 
+- The software shall be accessible from the public internet.
+- The application should be served as a docker container.
+- The application shall be locally deployed using docker configurations provided.
+- The application shall have an admin panel.
+- The Django Data Base objects should be visible from admin panel. 
+- The admin panel in the application should provide Data Base control (**add**, **delete**, **edit**).
 
+### Profile Management Requirements
+- Users shall be able to sign up to the application using their **First Name**, **Last Name**, **username**, **email **and **password**.
+- Users shall login the webpage using Username and Password they created. 
+- Users shall be able to add Biography to their profile
+- Users shall be able to Edit their First Name, Last Name, email and Biography.
+- Users shall be able to logout from a profile and login via another profile as they wish.
+- Users shall be logged in for a period of time unless they log out from the app or they stay inactive for too long.
+- Users shall be able to view their own profiles.
+- Users shall be able to view others profiles.
+
+### Post and Review Requirements
+- Users shall be able to enter "**Title**", "**Story**", "**Time**" and "**Place**" information for a story.
+- Users shall be able to post stories. 
+- Users shall be able to view stories.
+- Users shall be able to see all of the stories posted in their home page.
+- Stories should be listed in the home page and profile page.
+- Each user shall be able to post as many stories as they wish.
+- When a user is deleted all of the related stories shall be deleted too.
+- Users shall be able to use google map on the story review page to see the place from the perspectives "**google maps view**", "**satellite view**" and "**Street View**"
+
+## Story Interaction Requirements
+- Users shall be able to comment on stories.
+- Users shall be able to like others stories.
+- Users should not be able to like their own stories. 
+- Users shall be able to view comments for a specific story along with the author of the comment.
+- Users shall be able to see the number of likes and comments from home page and profile page where stories are listed.
+
+- Users shall be able to follow other users.
 ## Non-Functional Requirements
 - The personal information of the users should be kept secret. 
 - The software shall have the ability to handle more than 1000 stories being post at the same time. 
