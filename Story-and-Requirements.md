@@ -32,14 +32,14 @@ I went to Antalya at the start of my first work for a Technology & Innovation Co
 - When a user is deleted all of the related stories shall be deleted too.
 - Users shall be able to use google map on the story review page to see the place from the perspectives "**Google Maps View**", "**Satellite View**" and "**Street View**"
 
-## Story Interaction Requirements
+### Story Interaction Requirements
 - Users shall be able to comment on stories.
 - Users shall be able to like others stories.
 - Users should not be able to like their own stories. 
 - Users shall be able to view comments for a specific story along with the author of the comment.
 - Users shall be able to see the number of likes and comments from home page and profile page where stories are listed.
 
-## Follow Managment Requirements
+### Follow Managment Requirements
 - Users shall be able to follow other users.
 - Users shall be able to unfollow other users.
 - Users shall be able to see the list of users following a specific profile.
