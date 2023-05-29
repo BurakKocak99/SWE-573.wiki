@@ -10,4 +10,3 @@ http://ec2-75-101-234-112.compute-1.amazonaws.com/
 
 
 ## Project Report
-[Swe573 Spring 2023- FinalProjectReport-Burak Koçak.docx](https://github.com/BurakKocak99/SWE-573/files/11587714/Swe573.Spring.2023-.FinalProjectReport-Burak.Kocak.docx)
